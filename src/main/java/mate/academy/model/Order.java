@@ -18,7 +18,7 @@ public class Order {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @OneToMany(fetch = FetchType.LAZY)
+    @OneToMany(mappedBy = "movieSession", fetch = FetchType.LAZY)
     private List<Ticket> tickets;
 
     private LocalDateTime orderDate;
