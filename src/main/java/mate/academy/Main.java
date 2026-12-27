@@ -69,15 +69,15 @@ public class Main {
 
         ShoppingCartService shoppingCartService =
                 (ShoppingCartService) injector.getInstance(ShoppingCartService.class);
-        ShoppingCart cart = shoppingCartService.getByUser(user);
         shoppingCartService.addSession(tomorrowMovieSession, user);
+        ShoppingCart cart = shoppingCartService.getByUser(user);
 
         OrderService orderService =
                 (OrderService) injector.getInstance(OrderService.class);
         Order completeOrder = orderService.completeOrder(cart);
 
         System.out.println("Complete order: " + completeOrder);
-        System.out.println(("Cart after order: " + shoppingCartService.getByUser(user)));
+        System.out.println(("Cart after order: " + shoppingCartService.getByUser(user));
         System.out.println("Order history: " + orderService.getOrdersHistory(user));
     }
 }
