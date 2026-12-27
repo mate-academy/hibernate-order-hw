@@ -77,7 +77,7 @@ public class Main {
         Order completeOrder = orderService.completeOrder(cart);
 
         System.out.println("Complete order: " + completeOrder);
-        System.out.println(("Cart after order: " + shoppingCartService.getByUser(user));
+        System.out.println(("Cart after order: " + shoppingCartService.getByUser(user)));
         System.out.println("Order history: " + orderService.getOrdersHistory(user));
     }
 }
